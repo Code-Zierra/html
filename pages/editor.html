@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Code Editor - HTML Mastery</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/code-editor.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 HTML Mastery</h1>
+                <p class="tagline">Master HTML from Beginner to Advanced</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Tutorials ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="basics.html">Beginners</a>
+                        <a href="intermediate.html">Intermediate</a>
+                        <a href="advanced.html">Advanced</a>
+                    </div>
+                </li>
+                <li><a href="exercises.html" class="nav-link">Exercises</a></li>
+                <li><a href="labs.html" class="nav-link">Labs</a></li>
+                <li><a href="editor.html" class="nav-link active">Code Editor</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h1>Interactive HTML Code Editor</h1>
+            <p style="color: rgba(255,255,255,0.9);">Write, edit, and preview HTML code in real-time</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section style="padding: 3rem 0;">
+        <div class="container">
+            <!-- Editor Introduction -->
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 0.5rem; margin-bottom: 2rem; border-left: 4px solid var(--primary-color);">
+                <h2 style="margin-top: 0; color: var(--primary-color);">Welcome to the HTML Editor!</h2>
+                <p>This interactive editor allows you to write HTML code and see the results instantly. Type or paste your HTML code on the left, and the live preview will update on the right.</p>
+                <p><strong>Tip:</strong> Use the buttons below the editor to clear your code, format it, or download your work.</p>
+            </div>
+
+            <!-- Code Editor -->
+            <div class="code-editor-wrapper">
+                <!-- Editor Panel -->
+                <div class="editor-panel">
+                    <div class="editor-header">
+                        <span>HTML Code</span>
+                        <div class="editor-tools">
+                            <button id="formatBtn" title="Format Code">Format</button>
+                            <button id="clearBtn" title="Clear Code">Clear</button>
+                            <button id="downloadBtn" title="Download HTML">Download</button>
+                        </div>
+                    </div>
+                    <textarea class="editor-textarea" placeholder="Write your HTML code here..."><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Website!</h1>
+    <p>This is a <span class="highlight">sample HTML page</span> created in the interactive editor.</p>
+    <h2>Features</h2>
+    <ul>
+        <li>Real-time preview</li>
+        <li>Syntax highlighting</li>
+        <li>Easy to use</li>
+        <li>No installation required</li>
+    </ul>
+    <h2>Try It Yourself</h2>
+    <p>Edit the code on the left and watch the preview update instantly!</p>
+</body>
+</html></textarea>
+                </div>
+
+                <!-- Preview Panel -->
+                <div class="preview-panel">
+                    <div class="preview-header">
+                        <span>Live Preview</span>
+                    </div>
+                    <div class="preview-content"></div>
+                </div>
+            </div>
+
+            <!-- Editor Controls -->
+            <div style="margin-top: 2rem; padding: 2rem; background: #f9fafb; border-radius: 0.5rem;">
+                <h3>Editor Features</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div>
+                        <h4>💾 Download</h4>
+                        <p>Save your code as an HTML file</p>
+                    </div>
+                    <div>
+                        <h4>🧹 Format Code</h4>
+                        <p>Auto-format your HTML code</p>
+                    </div>
+                    <div>
+                        <h4>🔄 Live Preview</h4>
+                        <p>See changes instantly</p>
+                    </div>
+                    <div>
+                        <h4>📝 Tab Support</h4>
+                        <p>Press Tab to indent code</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Example Code Snippets -->
+            <div style="margin-top: 3rem;">
+                <h2>Quick Start Templates</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                    <div style="background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                        <h4>Basic Page</h4>
+                        <p>A simple HTML template to get started</p>
+                        <button class="btn btn-outline" onclick="insertTemplate('basic')">Use Template</button>
+                    </div>
+                    <div style="background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                        <h4>Simple Form</h4>
+                        <p>HTML form with common input fields</p>
+                        <button class="btn btn-outline" onclick="insertTemplate('form')">Use Template</button>
+                    </div>
+                    <div style="background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                        <h4>Image Gallery</h4>
+                        <p>Simple image gallery layout</p>
+                        <button class="btn btn-outline" onclick="insertTemplate('gallery')">Use Template</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tips & Tricks -->
+            <div style="margin-top: 3rem; background: #e7f3ff; padding: 2rem; border-radius: 0.5rem; border-left: 4px solid var(--primary-color);">
+                <h2 style="color: var(--primary-color); margin-top: 0;">💡 Tips & Tricks</h2>
+                <ul>
+                    <li><strong>Tab Key:</strong> Use Tab to indent your code for better readability</li>
+                    <li><strong>Auto-Save:</strong> Your code is updated in the preview as you type</li>
+                    <li><strong>Keyboard Shortcuts:</strong> Use Ctrl+A to select all code</li>
+                    <li><strong>Copy Code:</strong> Select all code and copy it to use elsewhere</li>
+                    <li><strong>Responsive:</strong> The preview adapts to different screen sizes</li>
+                    <li><strong>HTML Only:</strong> You can use CSS and JavaScript in this editor!</li>
+                </ul>
+            </div>
+
+            <!-- Navigation -->
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem; gap: 1rem;">
+                <a href="basics.html" class="btn btn-outline">← Back to Tutorials</a>
+                <a href="exercises.html" class="btn btn-primary">Practice Exercises →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML Mastery</h4>
+                    <p>A comprehensive HTML tutorial platform designed to teach you professional web development skills.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="basics.html">Beginner Tutorials</a></li>
+                        <li><a href="intermediate.html">Intermediate</a></li>
+                        <li><a href="advanced.html">Advanced</a></li>
+                        <li><a href="editor.html">Code Editor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a href="labs.html">Labs</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML Mastery. All rights reserved. | Made with ❤️ for web developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        // Format button
+        document.getElementById('formatBtn')?.addEventListener('click', function() {
+            const editor = document.querySelector('.editor-textarea');
+            if (editor) {
+                const codeEditor = window.codeEditorInstance;
+                if (codeEditor) codeEditor.formatCode();
+            }
+        });
+
+        // Clear button
+        document.getElementById('clearBtn')?.addEventListener('click', function() {
+            if (confirm('Are you sure you want to clear all code?')) {
+                const editor = document.querySelector('.editor-textarea');
+                if (editor) {
+                    editor.value = '';
+                    const codeEditor = window.codeEditorInstance;
+                    if (codeEditor) codeEditor.updatePreview();
+                }
+            }
+        });
+
+        // Download button
+        document.getElementById('downloadBtn')?.addEventListener('click', function() {
+            const editor = document.querySelector('.editor-textarea');
+            if (editor) {
+                const codeEditor = window.codeEditorInstance;
+                if (codeEditor) codeEditor.download();
+            }
+        });
+
+        // Template insertion
+        function insertTemplate(type) {
+            const templates = {
+                basic: `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome</h1>
+    </header>
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <p>Tell your story here...</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Your Name</p>
+    </footer>
+</body>
+</html>`,
+                form: `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        
+        <button type="submit">Send</button>
+    </form>
+</body>
+</html>`,
+                gallery: `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Photo Gallery</h1>
+    <div class="gallery">
+        <img src="image1.jpg" alt="Photo 1">
+        <img src="image2.jpg" alt="Photo 2">
+        <img src="image3.jpg" alt="Photo 3">
+        <img src="image4.jpg" alt="Photo 4">
+        <img src="image5.jpg" alt="Photo 5">
+        <img src="image6.jpg" alt="Photo 6">
+    </div>
+</body>
+</html>`
+            };
+
+            const editor = document.querySelector('.editor-textarea');
+            if (editor && templates[type]) {
+                editor.value = templates[type];
+                const codeEditor = window.codeEditorInstance;
+                if (codeEditor) codeEditor.updatePreview();
+            }
+        }
+
+        // Store editor instance globally
+        document.addEventListener('DOMContentLoaded', function() {
+            const editArea = document.querySelector('.editor-textarea');
+            if (editArea) {
+                // Create a simple code editor instance
+                window.codeEditorInstance = {
+                    updatePreview: function() {
+                        const code = editArea.value;
+                        const preview = document.querySelector('.preview-content');
+                        if (preview && preview.querySelector('iframe')) {
+                            const iframe = preview.querySelector('iframe');
+                            try {
+                                iframe.contentDocument.open();
+                                iframe.contentDocument.write(code);
+                                iframe.contentDocument.close();
+                            } catch (e) {
+                                console.error('Preview error:', e);
+                            }
+                        }
+                    },
+                    download: function() {
+                        const code = editArea.value;
+                        const blob = new Blob([code], { type: 'text/html' });
+                        const url = URL.createObjectURL(blob);
+                        const a = document.createElement('a');
+                        a.href = url;
+                        a.download = 'index.html';
+                        a.click();
+                        URL.revokeObjectURL(url);
+                    },
+                    formatCode: function() {
+                        let code = editArea.value;
+                        code = code.replace(/</g, '\n<').trim();
+                        editArea.value = code;
+                        this.updatePreview();
+                    }
+                };
+
+                // Initial preview
+                window.codeEditorInstance.updatePreview();
+                
+                // Update on input
+                editArea.addEventListener('input', function() {
+                    window.codeEditorInstance.updatePreview();
+                });
+
+                // Handle tab key
+                editArea.addEventListener('keydown', function(e) {
+                    if (e.key === 'Tab') {
+                        e.preventDefault();
+                        const start = this.selectionStart;
+                        const end = this.selectionEnd;
+                        this.value = this.value.substring(0, start) + '\t' + this.value.substring(end);
+                        this.selectionStart = this.selectionEnd = start + 1;
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

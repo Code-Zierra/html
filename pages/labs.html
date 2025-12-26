@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical HTML Labs - Build Real Projects - HTML Mastery</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 HTML Mastery</h1>
+                <p class="tagline">Master HTML from Beginner to Advanced</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Tutorials ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="basics.html">Beginners</a>
+                        <a href="intermediate.html">Intermediate</a>
+                        <a href="advanced.html">Advanced</a>
+                    </div>
+                </li>
+                <li><a href="exercises.html" class="nav-link">Exercises</a></li>
+                <li><a href="labs.html" class="nav-link active">Labs</a></li>
+                <li><a href="editor.html" class="nav-link">Code Editor</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <section class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h1>Practical HTML Labs</h1>
+            <p style="color: rgba(255,255,255,0.9);">Build real-world projects and apply your knowledge</p>
+        </div>
+    </section>
+
+    <section style="padding: 3rem 0;">
+        <div class="container">
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 0.5rem; margin-bottom: 3rem; border-left: 4px solid var(--primary-color);">
+                <h2 style="margin-top: 0; color: var(--primary-color);">Complete Real-World Projects</h2>
+                <p>Apply your HTML knowledge to build complete, functional websites. These labs combine HTML with CSS and basic JavaScript to create projects you can actually use and deploy.</p>
+            </div>
+
+            <!-- Lab 1: Personal Portfolio -->
+            <div style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <div>
+                        <h2>🖼️ Lab 1: Personal Portfolio Website</h2>
+                        <span class="difficulty easy" style="display: inline-block; margin-bottom: 1rem;">Beginner</span>
+                        <p><strong>Objective:</strong> Create a professional portfolio website to showcase your work and skills.</p>
+                    </div>
+                </div>
+
+                <h3>Project Requirements</h3>
+                <ul>
+                    <li>Home page with hero section</li>
+                    <li>About section with bio and skills</li>
+                    <li>Portfolio/Projects section with featured work</li>
+                    <li>Contact section with form</li>
+                    <li>Responsive navigation menu</li>
+                    <li>Footer with social links</li>
+                </ul>
+
+                <h3>Technologies</h3>
+                <p>HTML + CSS + Basic JavaScript</p>
+
+                <h3>Learning Outcomes</h3>
+                <ul>
+                    <li>Semantic HTML structure</li>
+                    <li>Creating responsive layouts</li>
+                    <li>Form handling</li>
+                    <li>Navigation patterns</li>
+                </ul>
+
+                <button class="btn btn-primary" onclick="showLabDetails('lab1')">View Full Instructions</button>
+                <a href="../pages/editor.html" class="btn btn-secondary">Start Coding</a>
+
+                <div id="lab1-details" style="display:none; background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin-top: 1rem;">
+                    <h4>Getting Started</h4>
+                    <ol>
+                        <li>Create an index.html file</li>
+                        <li>Add semantic HTML structure with header, nav, main, and footer</li>
+                        <li>Create sections for hero, about, portfolio, and contact</li>
+                        <li>Add a contact form with proper labels</li>
+                        <li>Style with CSS to make it look professional</li>
+                        <li>Add navigation functionality with JavaScript</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Lab 2: Blog Platform -->
+            <div style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <div>
+                        <h2>📝 Lab 2: Blog Platform</h2>
+                        <span class="difficulty medium" style="display: inline-block; margin-bottom: 1rem;">Intermediate</span>
+                        <p><strong>Objective:</strong> Build a multi-page blog with articles, categories, and search functionality.</p>
+                    </div>
+                </div>
+
+                <h3>Project Requirements</h3>
+                <ul>
+                    <li>Home page with featured articles</li>
+                    <li>Individual article pages</li>
+                    <li>Category pages</li>
+                    <li>Search functionality</li>
+                    <li>Comments section (HTML structure)</li>
+                    <li>Sidebar with recent posts</li>
+                    <li>Pagination</li>
+                </ul>
+
+                <h3>Technologies</h3>
+                <p>HTML + CSS + JavaScript</p>
+
+                <h3>Learning Outcomes</h3>
+                <ul>
+                    <li>Multi-page website structure</li>
+                    <li>Article layout patterns</li>
+                    <li>Dynamic content with JavaScript</li>
+                    <li>SEO best practices</li>
+                </ul>
+
+                <button class="btn btn-primary" onclick="showLabDetails('lab2')">View Full Instructions</button>
+                <a href="../pages/editor.html" class="btn btn-secondary">Start Coding</a>
+
+                <div id="lab2-details" style="display:none; background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin-top: 1rem;">
+                    <h4>Getting Started</h4>
+                    <ol>
+                        <li>Create index.html (home page)</li>
+                        <li>Create article template (article.html)</li>
+                        <li>Create category pages</li>
+                        <li>Add search functionality with JavaScript</li>
+                        <li>Implement article pagination</li>
+                        <li>Add comment section structure</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Lab 3: E-Commerce Product Page -->
+            <div style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <div>
+                        <h2>🛍️ Lab 3: E-Commerce Product Page</h2>
+                        <span class="difficulty medium" style="display: inline-block; margin-bottom: 1rem;">Intermediate</span>
+                        <p><strong>Objective:</strong> Create a professional product page with image gallery and purchase options.</p>
+                    </div>
+                </div>
+
+                <h3>Project Requirements</h3>
+                <ul>
+                    <li>Product image gallery with thumbnails</li>
+                    <li>Product details (title, price, rating)</li>
+                    <li>Product description and specifications</li>
+                    <li>Add to cart functionality (UI only)</li>
+                    <li>Size/Color selection</li>
+                    <li>Reviews section</li>
+                    <li>Related products</li>
+                    <li>Wishlist button</li>
+                </ul>
+
+                <h3>Technologies</h3>
+                <p>HTML + CSS + JavaScript</p>
+
+                <h3>Learning Outcomes</h3>
+                <ul>
+                    <li>Complex form structures</li>
+                    <li>Image gallery implementation</li>
+                    <li>Interactive elements with JavaScript</li>
+                    <li>E-commerce UI patterns</li>
+                </ul>
+
+                <button class="btn btn-primary" onclick="showLabDetails('lab3')">View Full Instructions</button>
+                <a href="../pages/editor.html" class="btn btn-secondary">Start Coding</a>
+
+                <div id="lab3-details" style="display:none; background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin-top: 1rem;">
+                    <h4>Getting Started</h4>
+                    <ol>
+                        <li>Create product page structure</li>
+                        <li>Build image gallery with thumbnails</li>
+                        <li>Add product information section</li>
+                        <li>Create purchase options form</li>
+                        <li>Add reviews and ratings section</li>
+                        <li>Implement image switching with JavaScript</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Lab 4: Landing Page -->
+            <div style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <div>
+                        <h2>🚀 Lab 4: SaaS Landing Page</h2>
+                        <span class="difficulty hard" style="display: inline-block; margin-bottom: 1rem;">Advanced</span>
+                        <p><strong>Objective:</strong> Build a conversion-focused landing page for a software product.</p>
+                    </div>
+                </div>
+
+                <h3>Project Requirements</h3>
+                <ul>
+                    <li>Hero section with clear value proposition</li>
+                    <li>Features section with icons</li>
+                    <li>Pricing table</li>
+                    <li>Testimonials/Reviews</li>
+                    <li>FAQ section</li>
+                    <li>CTA buttons throughout</li>
+                    <li>Newsletter signup form</li>
+                    <li>Trust badges/Social proof</li>
+                    <li>Responsive design</li>
+                </ul>
+
+                <h3>Technologies</h3>
+                <p>HTML + CSS + JavaScript</p>
+
+                <h3>Learning Outcomes</h3>
+                <ul>
+                    <li>Conversion-focused design patterns</li>
+                    <li>Advanced form handling</li>
+                    <li>Responsive tables (pricing)</li>
+                    <li>Modal windows for additional info</li>
+                    <li>Smooth scrolling and animations</li>
+                </ul>
+
+                <button class="btn btn-primary" onclick="showLabDetails('lab4')">View Full Instructions</button>
+                <a href="../pages/editor.html" class="btn btn-secondary">Start Coding</a>
+
+                <div id="lab4-details" style="display:none; background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin-top: 1rem;">
+                    <h4>Getting Started</h4>
+                    <ol>
+                        <li>Create hero section with headline and CTA</li>
+                        <li>Build features section with grid layout</li>
+                        <li>Create responsive pricing table</li>
+                        <li>Add testimonials carousel</li>
+                        <li>Build FAQ accordion structure</li>
+                        <li>Add signup forms</li>
+                        <li>Implement smooth scrolling with JavaScript</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Lab 5: Documentation Site -->
+            <div style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <div>
+                        <h2>📚 Lab 5: Documentation Website</h2>
+                        <span class="difficulty hard" style="display: inline-block; margin-bottom: 1rem;">Advanced</span>
+                        <p><strong>Objective:</strong> Create comprehensive documentation for a software project.</p>
+                    </div>
+                </div>
+
+                <h3>Project Requirements</h3>
+                <ul>
+                    <li>Table of contents with navigation</li>
+                    <li>Code examples with syntax highlighting</li>
+                    <li>Search functionality</li>
+                    <li>Breadcrumb navigation</li>
+                    <li>Sidebar with nested navigation</li>
+                    <li>Version selector</li>
+                    <li>Dark mode toggle</li>
+                    <li>Print-friendly pages</li>
+                    <li>Multi-language support (structure)</li>
+                </ul>
+
+                <h3>Technologies</h3>
+                <p>HTML + CSS + JavaScript</p>
+
+                <h3>Learning Outcomes</h3>
+                <ul>
+                    <li>Complex navigation structures</li>
+                    <li>Accessibility in documentation</li>
+                    <li>Code formatting and display</li>
+                    <li>Theme switching with localStorage</li>
+                    <li>Table of contents generation</li>
+                </ul>
+
+                <button class="btn btn-primary" onclick="showLabDetails('lab5')">View Full Instructions</button>
+                <a href="../pages/editor.html" class="btn btn-secondary">Start Coding</a>
+
+                <div id="lab5-details" style="display:none; background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin-top: 1rem;">
+                    <h4>Getting Started</h4>
+                    <ol>
+                        <li>Create documentation home page</li>
+                        <li>Build multi-level navigation</li>
+                        <li>Create page template for documentation</li>
+                        <li>Add code block styling</li>
+                        <li>Implement search functionality</li>
+                        <li>Add theme switcher</li>
+                        <li>Create table of contents generator</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Submission Guidelines -->
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 0.5rem; border-left: 4px solid var(--primary-color); margin-bottom: 2rem;">
+                <h2 style="margin-top: 0; color: var(--primary-color);">✓ Lab Completion Checklist</h2>
+                <ul>
+                    <li>✓ All HTML is semantic and well-structured</li>
+                    <li>✓ Code is properly indented and formatted</li>
+                    <li>✓ All required sections are included</li>
+                    <li>✓ Forms have proper labels and validation</li>
+                    <li>✓ Images have alt text</li>
+                    <li>✓ Page is mobile responsive</li>
+                    <li>✓ No HTML errors in W3C validator</li>
+                    <li>✓ Accessibility standards met (WCAG 2.1)</li>
+                    <li>✓ Code is commented where necessary</li>
+                </ul>
+            </div>
+
+            <!-- Navigation -->
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem; gap: 1rem; flex-wrap: wrap;">
+                <a href="advanced.html" class="btn btn-outline">← Back to Advanced</a>
+                <a href="exercises.html" class="btn btn-primary">Practice Exercises →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML Mastery</h4>
+                    <p>A comprehensive HTML tutorial platform designed to teach you professional web development skills.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="basics.html">Beginner Tutorials</a></li>
+                        <li><a href="intermediate.html">Intermediate</a></li>
+                        <li><a href="advanced.html">Advanced</a></li>
+                        <li><a href="editor.html">Code Editor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a href="labs.html">Labs</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML Mastery. All rights reserved. | Made with ❤️ for web developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showLabDetails(labId) {
+            const element = document.getElementById(labId + '-details');
+            if (element) {
+                element.style.display = element.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+    </script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

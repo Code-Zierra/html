@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Advanced Tutorials - HTML Mastery</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 HTML Mastery</h1>
+                <p class="tagline">Master HTML from Beginner to Advanced</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Tutorials ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="basics.html">Beginners</a>
+                        <a href="intermediate.html">Intermediate</a>
+                        <a href="advanced.html">Advanced</a>
+                    </div>
+                </li>
+                <li><a href="exercises.html" class="nav-link">Exercises</a></li>
+                <li><a href="labs.html" class="nav-link">Labs</a></li>
+                <li><a href="editor.html" class="nav-link">Code Editor</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <section class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h1>HTML Advanced Level</h1>
+            <p style="color: rgba(255,255,255,0.9);">Master accessibility, SEO, performance, and professional practices</p>
+        </div>
+    </section>
+
+    <section style="padding: 3rem 0;">
+        <div class="container">
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 0.5rem; margin-bottom: 3rem; border-left: 4px solid var(--primary-color);">
+                <h2 style="margin-top: 0; color: var(--primary-color);">Advanced HTML Concepts</h2>
+                <p>Take your HTML skills to the professional level. Learn about accessibility, SEO optimization, performance best practices, and modern web standards.</p>
+            </div>
+
+            <!-- Accessibility Section -->
+            <div id="accessibility" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: #10b981; border-bottom: 2px solid #10b981; padding-bottom: 1rem;">♿ Web Accessibility (A11y)</h2>
+                <p>Web accessibility ensures that all users, including those with disabilities, can use your website.</p>
+                
+                <h3>ARIA Attributes</h3>
+                <p>ARIA (Accessible Rich Internet Applications) helps describe content to assistive technologies.</p>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;!-- Role attribute --&gt;
+&lt;div role="navigation"&gt;...&lt;/div&gt;
+
+&lt;!-- Label for screen readers --&gt;
+&lt;button aria-label="Close menu"&gt;✕&lt;/button&gt;
+
+&lt;!-- Describe complex content --&gt;
+&lt;img src="chart.png" aria-describedby="chart-desc"&gt;
+&lt;p id="chart-desc"&gt;Chart showing...&lt;/p&gt;
+
+&lt;!-- Live regions for updates --&gt;
+&lt;div aria-live="polite" aria-atomic="true"&gt;
+    Content updates here
+&lt;/div&gt;</code></pre>
+                </div>
+
+                <h3>Accessibility Best Practices</h3>
+                <ul>
+                    <li>✓ Always include alt text for images</li>
+                    <li>✓ Use semantic HTML elements</li>
+                    <li>✓ Ensure proper heading hierarchy</li>
+                    <li>✓ Provide labels for form inputs</li>
+                    <li>✓ Ensure sufficient color contrast (4.5:1 ratio)</li>
+                    <li>✓ Make keyboard navigation possible</li>
+                    <li>✓ Test with screen readers</li>
+                    <li>✓ Avoid using color as the only indicator</li>
+                </ul>
+            </div>
+
+            <!-- SEO Section -->
+            <div id="seo" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: #f59e0b; border-bottom: 2px solid #f59e0b; padding-bottom: 1rem;">🔍 SEO Optimization</h2>
+                <p>Optimize your HTML for search engines to improve visibility and rankings.</p>
+                
+                <h3>Meta Tags for SEO</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    
+    &lt;!-- Page title (50-60 characters) --&gt;
+    &lt;title&gt;Your Page Title | Your Site Name&lt;/title&gt;
+    
+    &lt;!-- Description (155-160 characters) --&gt;
+    &lt;meta name="description" content="Brief description of page content"&gt;
+    
+    &lt;!-- Keywords --&gt;
+    &lt;meta name="keywords" content="keyword1, keyword2, keyword3"&gt;
+    
+    &lt;!-- Open Graph for social sharing --&gt;
+    &lt;meta property="og:title" content="Title"&gt;
+    &lt;meta property="og:description" content="Description"&gt;
+    &lt;meta property="og:image" content="image.jpg"&gt;
+    
+    &lt;!-- Canonical URL --&gt;
+    &lt;link rel="canonical" href="https://example.com/page"&gt;
+&lt;/head&gt;</code></pre>
+                </div>
+
+                <h3>Structured Data (Schema.org)</h3>
+                <p>Use structured data to help search engines understand your content:</p>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;article itemscope itemtype="https://schema.org/Article"&gt;
+    &lt;h1 itemprop="headline"&gt;Article Title&lt;/h1&gt;
+    &lt;p itemprop="author"&gt;By Author Name&lt;/p&gt;
+    &lt;time itemprop="datePublished" datetime="2025-01-01"&gt;
+        January 1, 2025
+    &lt;/time&gt;
+    &lt;p itemprop="articleBody"&gt;Article content...&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- Performance Section -->
+            <div id="performance" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: #ef4444; border-bottom: 2px solid #ef4444; padding-bottom: 1rem;">⚡ Performance Optimization</h2>
+                <p>Optimize your HTML for faster load times and better user experience.</p>
+                
+                <h3>Image Optimization</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;!-- Responsive images with srcset --&gt;
+&lt;img
+    src="image.jpg"
+    srcset="image-small.jpg 480w,
+            image-medium.jpg 768w,
+            image-large.jpg 1200w"
+    sizes="(max-width: 480px) 100vw,
+           (max-width: 768px) 50vw,
+           33vw"
+    alt="Description"&gt;
+
+&lt;!-- WebP with fallback --&gt;
+&lt;picture&gt;
+    &lt;source srcset="image.webp" type="image/webp"&gt;
+    &lt;img src="image.jpg" alt="Description"&gt;
+&lt;/picture&gt;</code></pre>
+                </div>
+
+                <h3>Performance Best Practices</h3>
+                <ul>
+                    <li>✓ Compress and optimize images</li>
+                    <li>✓ Use responsive images with srcset</li>
+                    <li>✓ Lazy load images and iframes</li>
+                    <li>✓ Minify CSS and JavaScript</li>
+                    <li>✓ Defer non-critical JavaScript</li>
+                    <li>✓ Use CDNs for static assets</li>
+                    <li>✓ Enable GZIP compression</li>
+                    <li>✓ Minimize render-blocking resources</li>
+                </ul>
+            </div>
+
+            <!-- Web APIs Section -->
+            <div id="apis" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: #2563eb; border-bottom: 2px solid #2563eb; padding-bottom: 1rem;">🔌 Web APIs & Features</h2>
+                <p>Leverage modern HTML5 APIs for enhanced functionality.</p>
+                
+                <h3>Data Attributes</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;button data-action="save" data-id="123" data-priority="high"&gt;
+    Save Document
+&lt;/button&gt;
+
+&lt;!-- Access with JavaScript --&gt;
+&lt;script&gt;
+    const btn = document.querySelector('button');
+    console.log(btn.dataset.action);    // 'save'
+    console.log(btn.dataset.id);        // '123'
+    console.log(btn.dataset.priority);  // 'high'
+&lt;/script&gt;</code></pre>
+                </div>
+
+                <h3>Custom Elements</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;!-- Define custom elements --&gt;
+&lt;my-component title="Hello"&gt;
+    Custom content
+&lt;/my-component&gt;
+
+&lt;!-- Use Web Components for reusability --&gt;
+&lt;user-card name="John" email="john@example.com"&gt;&lt;/user-card&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem; gap: 1rem; flex-wrap: wrap;">
+                <a href="intermediate.html" class="btn btn-outline">← Back to Intermediate</a>
+                <a href="labs.html" class="btn btn-primary">Practical Labs →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML Mastery</h4>
+                    <p>A comprehensive HTML tutorial platform designed to teach you professional web development skills.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="basics.html">Beginner Tutorials</a></li>
+                        <li><a href="intermediate.html">Intermediate</a></li>
+                        <li><a href="advanced.html">Advanced</a></li>
+                        <li><a href="editor.html">Code Editor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a href="labs.html">Labs</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML Mastery. All rights reserved. | Made with ❤️ for web developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

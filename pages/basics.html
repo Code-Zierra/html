@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Beginner Tutorials - HTML Mastery</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/code-editor.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 HTML Mastery</h1>
+                <p class="tagline">Master HTML from Beginner to Advanced</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Tutorials ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="basics.html">Beginners</a>
+                        <a href="intermediate.html">Intermediate</a>
+                        <a href="advanced.html">Advanced</a>
+                    </div>
+                </li>
+                <li><a href="exercises.html" class="nav-link">Exercises</a></li>
+                <li><a href="labs.html" class="nav-link">Labs</a></li>
+                <li><a href="editor.html" class="nav-link">Code Editor</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h1>HTML Basics - Beginner Level</h1>
+            <p style="color: rgba(255,255,255,0.9);">Learn the foundations of HTML and start your web development journey</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section style="padding: 3rem 0;">
+        <div class="container tutorial-page">
+            <!-- Sidebar Navigation -->
+            <aside class="sidebar">
+                <h3>📚 Lessons</h3>
+                <nav>
+                    <ul>
+                        <li><a href="#lesson-1" data-lesson="lesson-1" class="sidebar-link">What is HTML?</a></li>
+                        <li><a href="#lesson-2" data-lesson="lesson-2" class="sidebar-link">Document Structure</a></li>
+                        <li><a href="#lesson-3" data-lesson="lesson-3" class="sidebar-link">Headings & Paragraphs</a></li>
+                        <li><a href="#lesson-4" data-lesson="lesson-4" class="sidebar-link">Text Formatting</a></li>
+                        <li><a href="#lesson-5" data-lesson="lesson-5" class="sidebar-link">Links & Navigation</a></li>
+                        <li><a href="#lesson-6" data-lesson="lesson-6" class="sidebar-link">Images</a></li>
+                        <li><a href="#lesson-7" data-lesson="lesson-7" class="sidebar-link">Lists</a></li>
+                        <li><a href="#lesson-8" data-lesson="lesson-8" class="sidebar-link">Divs & Spans</a></li>
+                        <li><a href="#lesson-9" data-lesson="lesson-9" class="sidebar-link">Comments</a></li>
+                        <li><a href="#lesson-10" data-lesson="lesson-10" class="sidebar-link">Best Practices</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Content Area -->
+            <div class="content">
+                <!-- Lesson 1: What is HTML? -->
+                <div class="lesson active" id="lesson-1">
+                    <h2>What is HTML?</h2>
+                    <p>HTML stands for HyperText Markup Language. It is the standard markup language used to create web pages. HTML provides the structure and content of websites, while CSS handles styling and JavaScript adds interactivity.</p>
+
+                    <h3>The Three Pillars of Web Development</h3>
+                    <ul>
+                        <li><strong>HTML:</strong> Structure and content</li>
+                        <li><strong>CSS:</strong> Styling and layout</li>
+                        <li><strong>JavaScript:</strong> Interactivity and behavior</li>
+                    </ul>
+
+                    <div class="important-note">
+                        <h5>💡 Key Point</h5>
+                        <p>HTML is not a programming language; it's a markup language used to structure content on the web. Every website you visit is built with HTML!</p>
+                    </div>
+
+                    <h3>History of HTML</h3>
+                    <p>HTML was invented by Tim Berners-Lee in 1989 as a simple way to share documents over the internet. Since then, it has evolved through multiple versions:</p>
+                    <ul>
+                        <li>HTML 1.0 (1991) - The original version</li>
+                        <li>HTML 2.0 (1995) - Added tables and forms</li>
+                        <li>HTML 4.01 (1999) - Major improvements</li>
+                        <li>XHTML (2000) - XML-based HTML</li>
+                        <li>HTML5 (2014) - Current standard, includes semantic elements, audio/video, canvas, etc.</li>
+                    </ul>
+
+                    <div class="key-points">
+                        <h5>✓ Key Takeaways</h5>
+                        <ul>
+                            <li>HTML is the foundation of all websites</li>
+                            <li>It uses a system of tags to structure content</li>
+                            <li>HTML5 is the current standard</li>
+                            <li>HTML works alongside CSS and JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Lesson 2: Document Structure -->
+                <div class="lesson" id="lesson-2">
+                    <h2>HTML Document Structure</h2>
+                    <p>Every HTML document has a specific structure that tells the browser how to display the content. Understanding this structure is crucial for creating valid HTML.</p>
+
+                    <h3>The Basic Structure</h3>
+                    <div class="example">
+                        <h4>Example: Basic HTML Document</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Web Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Welcome to HTML!&lt;/h1&gt;
+    &lt;p&gt;This is my first web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <h3>Breaking Down the Structure</h3>
+                    <ul>
+                        <li><code>&lt;!DOCTYPE html&gt;</code> - Declares that this is an HTML5 document</li>
+                        <li><code>&lt;html&gt;</code> - The root element that wraps all content</li>
+                        <li><code>&lt;head&gt;</code> - Contains metadata and link to resources</li>
+                        <li><code>&lt;body&gt;</code> - Contains the actual content visible to users</li>
+                    </ul>
+
+                    <h3>Head Section</h3>
+                    <p>The head section contains important metadata:</p>
+                    <div class="example">
+                        <h4>Common Head Elements</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt; &lt;!-- Character encoding --&gt;
+    &lt;meta name="viewport" content="width=device-width"&gt; &lt;!-- Mobile optimization --&gt;
+    &lt;meta name="description" content="Page description"&gt; &lt;!-- SEO --&gt;
+    &lt;title&gt;Page Title&lt;/title&gt; &lt;!-- Browser tab title --&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt; &lt;!-- External CSS --&gt;
+    &lt;style&gt; /* Inline CSS */ &lt;/style&gt;
+    &lt;script src="script.js"&gt;&lt;/script&gt; &lt;!-- External JS --&gt;
+&lt;/head&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="key-points">
+                        <h5>✓ Key Takeaways</h5>
+                        <ul>
+                            <li>All HTML documents must start with &lt;!DOCTYPE html&gt;</li>
+                            <li>Head contains metadata and resource links</li>
+                            <li>Body contains visible content</li>
+                            <li>Proper structure is essential for search engines and browsers</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Lesson 3: Headings & Paragraphs -->
+                <div class="lesson" id="lesson-3">
+                    <h2>Headings & Paragraphs</h2>
+                    <p>Headings and paragraphs are fundamental building blocks of web content. They help organize information and make it readable.</p>
+
+                    <h3>HTML Headings</h3>
+                    <p>HTML provides six levels of headings, from &lt;h1&gt; (most important) to &lt;h6&gt; (least important).</p>
+
+                    <div class="example">
+                        <h4>Heading Levels</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;h1&gt;Main Heading - Most Important&lt;/h1&gt;
+&lt;h2&gt;Subheading&lt;/h2&gt;
+&lt;h3&gt;Sub-subheading&lt;/h3&gt;
+&lt;h4&gt;Minor heading&lt;/h4&gt;
+&lt;h5&gt;Even less important&lt;/h5&gt;
+&lt;h6&gt;Least important heading&lt;/h6&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                        <div class="example-result">
+                            <h5>Output:</h5>
+                            <h1>Main Heading - Most Important</h1>
+                            <h2>Subheading</h2>
+                            <h3>Sub-subheading</h3>
+                            <h4>Minor heading</h4>
+                            <h5>Even less important</h5>
+                            <h6>Least important heading</h6>
+                        </div>
+                    </div>
+
+                    <h3>Important Rules for Headings</h3>
+                    <ul>
+                        <li>Use only one &lt;h1&gt; per page (for SEO)</li>
+                        <li>Use headings in order (don't skip levels)</li>
+                        <li>Use headings for structure, not just styling</li>
+                        <li>Make headings descriptive and meaningful</li>
+                    </ul>
+
+                    <h3>Paragraphs</h3>
+                    <p>The &lt;p&gt; tag is used to define paragraphs of text.</p>
+
+                    <div class="example">
+                        <h4>Paragraph Example</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;p&gt;This is the first paragraph. It contains some text that explains something important.&lt;/p&gt;
+&lt;p&gt;This is the second paragraph. Each paragraph is displayed on a new line.&lt;/p&gt;
+&lt;p&gt;Paragraphs help organize content into readable chunks.&lt;/p&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <div class="important-note">
+                        <h5>⚠️ Important Note</h5>
+                        <p>Extra spaces and line breaks in your HTML code are ignored by the browser. Always use proper HTML tags for structure.</p>
+                    </div>
+                </div>
+
+                <!-- Lesson 4: Text Formatting -->
+                <div class="lesson" id="lesson-4">
+                    <h2>Text Formatting Tags</h2>
+                    <p>HTML provides several tags for formatting text to convey meaning and emphasis.</p>
+
+                    <h3>Common Text Formatting Tags</h3>
+
+                    <div class="example">
+                        <h4>Text Formatting Examples</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;p&gt;This is &lt;strong&gt;important text&lt;/strong&gt; using strong tag.&lt;/p&gt;
+&lt;p&gt;This is &lt;b&gt;bold text&lt;/b&gt; using bold tag.&lt;/p&gt;
+&lt;p&gt;This is &lt;em&gt;emphasized text&lt;/em&gt; using em tag.&lt;/p&gt;
+&lt;p&gt;This is &lt;i&gt;italic text&lt;/i&gt; using italic tag.&lt;/p&gt;
+&lt;p&gt;This is &lt;mark&gt;highlighted text&lt;/mark&gt; using mark tag.&lt;/p&gt;
+&lt;p&gt;This is &lt;small&gt;small text&lt;/small&gt; using small tag.&lt;/p&gt;
+&lt;p&gt;This is &lt;del&gt;deleted text&lt;/del&gt; and &lt;ins&gt;inserted text&lt;/ins&gt;.&lt;/p&gt;
+&lt;p&gt;E=mc&lt;sup&gt;2&lt;/sup&gt; and H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                        <div class="example-result">
+                            <h5>Output:</h5>
+                            <p>This is <strong>important text</strong> using strong tag.</p>
+                            <p>This is <b>bold text</b> using bold tag.</p>
+                            <p>This is <em>emphasized text</em> using em tag.</p>
+                            <p>This is <i>italic text</i> using italic tag.</p>
+                            <p>This is <mark>highlighted text</mark> using mark tag.</p>
+                            <p>This is <small>small text</small> using small tag.</p>
+                            <p>This is <del>deleted text</del> and <ins>inserted text</ins>.</p>
+                            <p>E=mc<sup>2</sup> and H<sub>2</sub>O</p>
+                        </div>
+                    </div>
+
+                    <h3>Semantic vs. Presentational Tags</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin: 1rem 0;">
+                        <tr style="background: #f0f0f0;">
+                            <th style="border: 1px solid #ddd; padding: 0.75rem; text-align: left;">Semantic Tag</th>
+                            <th style="border: 1px solid #ddd; padding: 0.75rem; text-align: left;">Presentational Tag</th>
+                            <th style="border: 1px solid #ddd; padding: 0.75rem; text-align: left;">Difference</th>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;"><code>&lt;strong&gt;</code></td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;"><code>&lt;b&gt;</code></td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">strong conveys importance, b just makes bold</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;"><code>&lt;em&gt;</code></td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;"><code>&lt;i&gt;</code></td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">em is emphasis, i is just italic</td>
+                        </tr>
+                    </table>
+
+                    <div class="key-points">
+                        <h5>✓ Best Practice</h5>
+                        <p>Always prefer semantic tags (<code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>) over presentational tags (<code>&lt;b&gt;</code>, <code>&lt;i&gt;</code>) for better SEO and accessibility.</p>
+                    </div>
+                </div>
+
+                <!-- Lesson 5: Links & Navigation -->
+                <div class="lesson" id="lesson-5">
+                    <h2>Links & Navigation</h2>
+                    <p>Links are the foundation of the web, connecting pages and resources together. The &lt;a&gt; tag creates hyperlinks.</p>
+
+                    <h3>Creating Links</h3>
+
+                    <div class="example">
+                        <h4>Basic Link Syntax</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;a href="https://www.example.com"&gt;Visit Example&lt;/a&gt;
+&lt;a href="about.html"&gt;About Us&lt;/a&gt;
+&lt;a href="index.html#section2"&gt;Jump to Section 2&lt;/a&gt;
+&lt;a href="mailto:info@example.com"&gt;Send Email&lt;/a&gt;
+&lt;a href="tel:+1234567890"&gt;Call Us&lt;/a&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <h3>Link Types</h3>
+                    <ul>
+                        <li><strong>Absolute URLs:</strong> Complete web addresses (https://www.example.com)</li>
+                        <li><strong>Relative URLs:</strong> Links to pages within your site (about.html)</li>
+                        <li><strong>Anchor Links:</strong> Links to specific sections (#section-id)</li>
+                        <li><strong>Email Links:</strong> mailto: protocol</li>
+                        <li><strong>Phone Links:</strong> tel: protocol</li>
+                    </ul>
+
+                    <h3>Link Attributes</h3>
+
+                    <div class="example">
+                        <h4>Common Link Attributes</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;a href="https://example.com" title="Visit Example"&gt;Example&lt;/a&gt;
+&lt;a href="file.pdf" download&gt;Download File&lt;/a&gt;
+&lt;a href="https://example.com" target="_blank"&gt;Open in New Tab&lt;/a&gt;
+&lt;a href="https://example.com" rel="noopener noreferrer"&gt;Secure Link&lt;/a&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="important-note">
+                        <h5>🔒 Security Note</h5>
+                        <p>When using target="_blank", always include rel="noopener noreferrer" to prevent security vulnerabilities.</p>
+                    </div>
+                </div>
+
+                <!-- Lesson 6: Images -->
+                <div class="lesson" id="lesson-6">
+                    <h2>Working with Images</h2>
+                    <p>Images make web pages more engaging. The &lt;img&gt; tag is used to embed images.</p>
+
+                    <h3>Image Syntax</h3>
+
+                    <div class="example">
+                        <h4>Basic Image Tag</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;img src="image.jpg" alt="Description of image"&gt;
+&lt;img src="photo.png" alt="A beautiful sunset" width="300" height="200"&gt;
+&lt;img src="icon.svg" alt="Logo"&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>Important Image Attributes</h3>
+                    <ul>
+                        <li><code>src</code> - The path to the image file (required)</li>
+                        <li><code>alt</code> - Alternative text if image can't load (required for accessibility)</li>
+                        <li><code>width</code> - Image width in pixels</li>
+                        <li><code>height</code> - Image height in pixels</li>
+                        <li><code>title</code> - Tooltip text on hover</li>
+                    </ul>
+
+                    <h3>Image Formats</h3>
+                    <ul>
+                        <li><strong>JPG:</strong> Best for photographs and complex images</li>
+                        <li><strong>PNG:</strong> Best for graphics, transparent backgrounds</li>
+                        <li><strong>GIF:</strong> For animations (use videos for modern animations)</li>
+                        <li><strong>WebP:</strong> Modern format, smaller file size</li>
+                        <li><strong>SVG:</strong> Scalable vector graphics, perfect for logos</li>
+                    </ul>
+
+                    <div class="key-points">
+                        <h5>✓ Best Practices</h5>
+                        <ul>
+                            <li>Always include meaningful alt text</li>
+                            <li>Optimize images for web (compress file size)</li>
+                            <li>Use appropriate image formats</li>
+                            <li>Specify width and height to prevent layout shift</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Lesson 7: Lists -->
+                <div class="lesson" id="lesson-7">
+                    <h2>HTML Lists</h2>
+                    <p>Lists organize information in a clear, structured way. HTML provides three types of lists.</p>
+
+                    <h3>Unordered Lists</h3>
+                    <p>Use &lt;ul&gt; for lists without a specific order:</p>
+
+                    <div class="example">
+                        <h4>Unordered List Example</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;ul&gt;
+    &lt;li&gt;First item&lt;/li&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+    &lt;li&gt;Third item&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <h3>Ordered Lists</h3>
+                    <p>Use &lt;ol&gt; for lists with a specific order:</p>
+
+                    <div class="example">
+                        <h4>Ordered List Example</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;ol&gt;
+    &lt;li&gt;First step&lt;/li&gt;
+    &lt;li&gt;Second step&lt;/li&gt;
+    &lt;li&gt;Third step&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <h3>Description Lists</h3>
+                    <p>Use &lt;dl&gt; for term-definition pairs:</p>
+
+                    <div class="example">
+                        <h4>Description List Example</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;HyperText Markup Language&lt;/dd&gt;
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Cascading Style Sheets&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <h3>Nested Lists</h3>
+                    <div class="example">
+                        <h4>Creating Nested Lists</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;ul&gt;
+    &lt;li&gt;Fruits
+        &lt;ul&gt;
+            &lt;li&gt;Apples&lt;/li&gt;
+            &lt;li&gt;Bananas&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Vegetables&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+                </div>
+
+                <!-- Lesson 8: Divs & Spans -->
+                <div class="lesson" id="lesson-8">
+                    <h2>Divs & Spans - Container Elements</h2>
+                    <p>Divs and spans are generic container elements used to group content for styling or scripting.</p>
+
+                    <h3>The &lt;div&gt; Element</h3>
+                    <p>Divs are block-level elements that create a new line before and after.</p>
+
+                    <div class="example">
+                        <h4>Div Example</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;div class="container"&gt;
+    &lt;h2&gt;Section Title&lt;/h2&gt;
+    &lt;p&gt;This is content inside a div.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="sidebar"&gt;
+    &lt;p&gt;This is sidebar content.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>The &lt;span&gt; Element</h3>
+                    <p>Spans are inline elements used for styling parts of text within a larger element:</p>
+
+                    <div class="example">
+                        <h4>Span Example</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;p&gt;This is &lt;span class="highlight"&gt;important text&lt;/span&gt; in a paragraph.&lt;/p&gt;</code></pre>
+                        </div>
+                        <button class="try-it-btn">Try It Yourself</button>
+                    </div>
+
+                    <h3>Div vs Span</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin: 1rem 0;">
+                        <tr style="background: #f0f0f0;">
+                            <th style="border: 1px solid #ddd; padding: 0.75rem; text-align: left;">Aspect</th>
+                            <th style="border: 1px solid #ddd; padding: 0.75rem; text-align: left;">Div</th>
+                            <th style="border: 1px solid #ddd; padding: 0.75rem; text-align: left;">Span</th>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Display Type</td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Block-level</td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Inline</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Line Breaking</td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Creates new line</td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">No line break</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Use Case</td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Large content sections</td>
+                            <td style="border: 1px solid #ddd; padding: 0.75rem;">Small text snippets</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Lesson 9: Comments -->
+                <div class="lesson" id="lesson-9">
+                    <h2>HTML Comments</h2>
+                    <p>Comments allow you to add notes in your code that are not displayed to users.</p>
+
+                    <h3>Comment Syntax</h3>
+
+                    <div class="example">
+                        <h4>HTML Comments</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;!-- This is a single-line comment --&gt;
+
+&lt;!-- 
+    This is a multi-line comment.
+    It can span several lines.
+    Very useful for adding notes to your code.
+--&gt;
+
+&lt;h1&gt;Page Title&lt;/h1&gt;
+&lt;!-- TODO: Add more content here --&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>When to Use Comments</h3>
+                    <ul>
+                        <li>Explain complex code sections</li>
+                        <li>Mark temporary changes or TODOs</li>
+                        <li>Document why you made certain choices</li>
+                        <li>Help other developers understand your code</li>
+                        <li>Temporarily disable code during development</li>
+                    </ul>
+
+                    <div class="important-note">
+                        <h5>📌 Important</h5>
+                        <p>Remember that comments are visible in the HTML source code. Don't put sensitive information in comments!</p>
+                    </div>
+                </div>
+
+                <!-- Lesson 10: Best Practices -->
+                <div class="lesson" id="lesson-10">
+                    <h2>HTML Best Practices</h2>
+                    <p>Writing clean, well-structured HTML is the foundation of good web development.</p>
+
+                    <h3>1. Semantic HTML</h3>
+                    <p>Use semantic elements that describe their content:</p>
+                    <div class="example">
+                        <h4>Good: Semantic HTML</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;header&gt;
+    &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+    &lt;article&gt;...&lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>2. Proper Indentation</h3>
+                    <p>Use consistent indentation (usually 4 spaces or 2 spaces):</p>
+                    <div class="example">
+                        <h4>Good: Proper Indentation</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;div class="container"&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Title&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;p&gt;Content&lt;/p&gt;
+    &lt;/main&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>3. Always Close Tags</h3>
+                    <ul>
+                        <li>Never leave tags unclosed</li>
+                        <li>Self-closing tags should be formatted: &lt;img /&gt; or &lt;br /&gt;</li>
+                        <li>Some tags never need closing (void elements): img, br, hr, input, etc.</li>
+                    </ul>
+
+                    <h3>4. Use Meaningful Attribute Values</h3>
+                    <div class="example">
+                        <h4>Good vs Poor Naming</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;!-- Good --&gt;
+&lt;div class="header-nav"&gt;...&lt;/div&gt;
+&lt;button id="submit-btn"&gt;Submit&lt;/button&gt;
+
+&lt;!-- Poor --&gt;
+&lt;div class="div1"&gt;...&lt;/div&gt;
+&lt;button id="btn"&gt;Submit&lt;/button&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>5. Accessibility First</h3>
+                    <ul>
+                        <li>Always include alt text on images</li>
+                        <li>Use semantic HTML elements</li>
+                        <li>Provide labels for form inputs</li>
+                        <li>Use proper heading hierarchy</li>
+                        <li>Ensure sufficient color contrast</li>
+                    </ul>
+
+                    <h3>6. Minimize Inline Styles</h3>
+                    <div class="example">
+                        <h4>Good: External CSS</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;!-- Good --&gt;
+&lt;p class="intro-text"&gt;...&lt;/p&gt;
+
+&lt;!-- Avoid --&gt;
+&lt;p style="color: blue; font-size: 18px;"&gt;...&lt;/p&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <h3>7. Mobile-First Approach</h3>
+                    <div class="example">
+                        <h4>Viewport Meta Tag</h4>
+                        <div class="example-code">
+                            <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="key-points">
+                        <h5>✓ Summary of Best Practices</h5>
+                        <ul>
+                            <li>Write semantic, meaningful HTML</li>
+                            <li>Keep your code clean and properly indented</li>
+                            <li>Always close your tags properly</li>
+                            <li>Use descriptive class and id names</li>
+                            <li>Prioritize accessibility</li>
+                            <li>Separate HTML, CSS, and JavaScript</li>
+                            <li>Test your code in multiple browsers</li>
+                            <li>Optimize for mobile devices</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div style="display: flex; justify-content: space-between; margin-top: 3rem;">
+                    <a href="../index.html" class="btn btn-outline">Back to Home</a>
+                    <a href="intermediate.html" class="btn btn-primary">Next: Intermediate →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML Mastery</h4>
+                    <p>A comprehensive HTML tutorial platform designed to teach you professional web development skills.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="basics.html">Beginner Tutorials</a></li>
+                        <li><a href="intermediate.html">Intermediate</a></li>
+                        <li><a href="advanced.html">Advanced</a></li>
+                        <li><a href="editor.html">Code Editor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a href="labs.html">Labs</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML Mastery. All rights reserved. | Made with ❤️ for web developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

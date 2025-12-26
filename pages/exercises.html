@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Exercises - Practice & Learn - HTML Mastery</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 HTML Mastery</h1>
+                <p class="tagline">Master HTML from Beginner to Advanced</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Tutorials ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="basics.html">Beginners</a>
+                        <a href="intermediate.html">Intermediate</a>
+                        <a href="advanced.html">Advanced</a>
+                    </div>
+                </li>
+                <li><a href="exercises.html" class="nav-link active">Exercises</a></li>
+                <li><a href="labs.html" class="nav-link">Labs</a></li>
+                <li><a href="editor.html" class="nav-link">Code Editor</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h1>HTML Practice Exercises</h1>
+            <p style="color: rgba(255,255,255,0.9);">Test your knowledge with hands-on coding exercises</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section style="padding: 3rem 0;">
+        <div class="container">
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 0.5rem; margin-bottom: 3rem; border-left: 4px solid var(--primary-color);">
+                <h2 style="margin-top: 0; color: var(--primary-color);">How to Use These Exercises</h2>
+                <p>Each exercise has a specific task to complete. Use the interactive code editor to write your HTML solution. Compare your answer with the expected result to check your progress.</p>
+            </div>
+
+            <!-- Beginner Exercises -->
+            <div style="margin-bottom: 3rem;">
+                <h2>🟢 Beginner Level</h2>
+                <div class="exercise-container">
+                    <!-- Exercise 1 -->
+                    <div class="exercise-card">
+                        <h3>Exercise 1: Create Your First Heading</h3>
+                        <span class="difficulty easy">Easy</span>
+                        <p><strong>Task:</strong> Create an HTML document with three headings using different levels (h1, h2, h3).</p>
+                        <div style="background: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin: 1rem 0;">
+                            <p><strong>Requirements:</strong></p>
+                            <ul>
+                                <li>One h1 heading with "My Website"</li>
+                                <li>One h2 heading with "Welcome"</li>
+                                <li>One h3 heading with "About Me"</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="showSolution('ex1')">Show Solution</button>
+                        <div id="ex1-solution" style="display:none; background: #d1fae5; padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <pre><code>&lt;h1&gt;My Website&lt;/h1&gt;
+&lt;h2&gt;Welcome&lt;/h2&gt;
+&lt;h3&gt;About Me&lt;/h3&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 2 -->
+                    <div class="exercise-card">
+                        <h3>Exercise 2: Write Paragraphs</h3>
+                        <span class="difficulty easy">Easy</span>
+                        <p><strong>Task:</strong> Create two paragraphs with at least 3 sentences each.</p>
+                        <div style="background: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin: 1rem 0;">
+                            <p><strong>Requirements:</strong></p>
+                            <ul>
+                                <li>Use proper &lt;p&gt; tags</li>
+                                <li>Write meaningful content</li>
+                                <li>Each paragraph must have at least 3 sentences</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="showSolution('ex2')">Show Solution</button>
+                        <div id="ex2-solution" style="display:none; background: #d1fae5; padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <pre><code>&lt;p&gt;This is the first paragraph. It contains important information. It helps explain the topic.&lt;/p&gt;
+&lt;p&gt;This is the second paragraph. It continues the discussion. It provides more details.&lt;/p&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intermediate Exercises -->
+            <div style="margin-bottom: 3rem;">
+                <h2>🟡 Intermediate Level</h2>
+                <div class="exercise-container">
+                    <!-- Exercise 3 -->
+                    <div class="exercise-card">
+                        <h3>Exercise 3: Create a Navigation Menu</h3>
+                        <span class="difficulty medium">Medium</span>
+                        <p><strong>Task:</strong> Create a navigation menu with links to different pages.</p>
+                        <div style="background: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin: 1rem 0;">
+                            <p><strong>Requirements:</strong></p>
+                            <ul>
+                                <li>Use &lt;nav&gt; tag</li>
+                                <li>Create links to: Home, About, Services, Contact</li>
+                                <li>Use semantic HTML</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="showSolution('ex3')">Show Solution</button>
+                        <div id="ex3-solution" style="display:none; background: #d1fae5; padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <pre><code>&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="about.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="services.html"&gt;Services&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 4 -->
+                    <div class="exercise-card">
+                        <h3>Exercise 4: Build a Simple Form</h3>
+                        <span class="difficulty medium">Medium</span>
+                        <p><strong>Task:</strong> Create a contact form with various input types.</p>
+                        <div style="background: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin: 1rem 0;">
+                            <p><strong>Requirements:</strong></p>
+                            <ul>
+                                <li>Text input for name</li>
+                                <li>Email input</li>
+                                <li>Textarea for message</li>
+                                <li>Submit button</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="showSolution('ex4')">Show Solution</button>
+                        <div id="ex4-solution" style="display:none; background: #d1fae5; padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <pre><code>&lt;form&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" required&gt;
+    
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+    
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message"&gt;&lt;/textarea&gt;
+    
+    &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Exercises -->
+            <div style="margin-bottom: 3rem;">
+                <h2>🔴 Advanced Level</h2>
+                <div class="exercise-container">
+                    <!-- Exercise 5 -->
+                    <div class="exercise-card">
+                        <h3>Exercise 5: Semantic Page Layout</h3>
+                        <span class="difficulty hard">Hard</span>
+                        <p><strong>Task:</strong> Create a complete page layout using semantic HTML5 elements.</p>
+                        <div style="background: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin: 1rem 0;">
+                            <p><strong>Requirements:</strong></p>
+                            <ul>
+                                <li>Use &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;footer&gt;</li>
+                                <li>Proper semantic structure</li>
+                                <li>Include all necessary meta tags</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="showSolution('ex5')">Show Solution</button>
+                        <div id="ex5-solution" style="display:none; background: #d1fae5; padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Site&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Website Title&lt;/h1&gt;&lt;/header&gt;
+    &lt;nav&gt;&lt;!-- Navigation --&gt;&lt;/nav&gt;
+    &lt;main&gt;
+        &lt;article&gt;&lt;h2&gt;Article Title&lt;/h2&gt;&lt;p&gt;Content...&lt;/p&gt;&lt;/article&gt;
+        &lt;aside&gt;&lt;!-- Sidebar --&gt;&lt;/aside&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;&lt;!-- Footer --&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 6 -->
+                    <div class="exercise-card">
+                        <h3>Exercise 6: Create an Accessible Form</h3>
+                        <span class="difficulty hard">Hard</span>
+                        <p><strong>Task:</strong> Build an accessible form with proper labels and ARIA attributes.</p>
+                        <div style="background: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin: 1rem 0;">
+                            <p><strong>Requirements:</strong></p>
+                            <ul>
+                                <li>Proper label associations</li>
+                                <li>Placeholder text</li>
+                                <li>Required field indicators</li>
+                                <li>ARIA attributes where needed</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="showSolution('ex6')">Show Solution</button>
+                        <div id="ex6-solution" style="display:none; background: #d1fae5; padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <pre><code>&lt;form aria-label="Login form"&gt;
+    &lt;div&gt;
+        &lt;label for="user"&gt;Username &lt;span aria-label="required"&gt;*&lt;/span&gt;&lt;/label&gt;
+        &lt;input id="user" type="text" placeholder="Enter username" required&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+        &lt;label for="pass"&gt;Password &lt;span aria-label="required"&gt;*&lt;/span&gt;&lt;/label&gt;
+        &lt;input id="pass" type="password" placeholder="Enter password" required&gt;
+    &lt;/div&gt;
+    &lt;button type="submit"&gt;Log In&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem; gap: 1rem;">
+                <a href="basics.html" class="btn btn-outline">← Back to Basics</a>
+                <a href="editor.html" class="btn btn-primary">Use Code Editor →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML Mastery</h4>
+                    <p>A comprehensive HTML tutorial platform designed to teach you professional web development skills.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="basics.html">Beginner Tutorials</a></li>
+                        <li><a href="intermediate.html">Intermediate</a></li>
+                        <li><a href="advanced.html">Advanced</a></li>
+                        <li><a href="editor.html">Code Editor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a href="labs.html">Labs</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML Mastery. All rights reserved. | Made with ❤️ for web developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showSolution(id) {
+            const element = document.getElementById(id + '-solution');
+            if (element) {
+                element.style.display = element.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+    </script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

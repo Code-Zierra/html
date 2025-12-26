@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Intermediate Tutorials - HTML Mastery</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 HTML Mastery</h1>
+                <p class="tagline">Master HTML from Beginner to Advanced</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Tutorials ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="basics.html">Beginners</a>
+                        <a href="intermediate.html">Intermediate</a>
+                        <a href="advanced.html">Advanced</a>
+                    </div>
+                </li>
+                <li><a href="exercises.html" class="nav-link">Exercises</a></li>
+                <li><a href="labs.html" class="nav-link">Labs</a></li>
+                <li><a href="editor.html" class="nav-link">Code Editor</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <section class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h1>HTML Intermediate Level</h1>
+            <p style="color: rgba(255,255,255,0.9);">Master forms, semantic HTML, and advanced structure</p>
+        </div>
+    </section>
+
+    <section style="padding: 3rem 0;">
+        <div class="container">
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 0.5rem; margin-bottom: 3rem; border-left: 4px solid var(--primary-color);">
+                <h2 style="margin-top: 0; color: var(--primary-color);">Intermediate HTML Topics</h2>
+                <p>Now that you've mastered the basics, it's time to dive deeper into intermediate concepts. Learn about forms, semantic HTML, accessibility, and more advanced techniques.</p>
+            </div>
+
+            <!-- Topics Overview -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+                <div style="background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-left: 4px solid var(--primary-color);">
+                    <h3>📋 HTML Forms</h3>
+                    <p>Learn to create interactive forms with various input types, validation, and best practices.</p>
+                    <a href="#forms" style="color: var(--primary-color); font-weight: 600;">Learn More →</a>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-left: 4px solid var(--secondary-color);">
+                    <h3>🏷️ Semantic HTML</h3>
+                    <p>Understand semantic HTML5 elements and their importance for SEO and accessibility.</p>
+                    <a href="#semantics" style="color: var(--secondary-color); font-weight: 600;">Learn More →</a>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-left: 4px solid var(--success-color);">
+                    <h3>🎬 Media Elements</h3>
+                    <p>Embed audio, video, and other media content in your HTML pages.</p>
+                    <a href="#media" style="color: var(--success-color); font-weight: 600;">Learn More →</a>
+                </div>
+            </div>
+
+            <!-- Forms Section -->
+            <div id="forms" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 1rem;">HTML Forms</h2>
+                <p>Forms are essential for collecting user input. Learn how to create accessible, functional forms.</p>
+                
+                <h3>Form Input Types</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;form&gt;
+    &lt;input type="text" placeholder="Text input"&gt;
+    &lt;input type="email" placeholder="Email"&gt;
+    &lt;input type="password" placeholder="Password"&gt;
+    &lt;input type="number" placeholder="Number"&gt;
+    &lt;input type="date"&gt;
+    &lt;input type="checkbox"&gt; Checkbox
+    &lt;input type="radio"&gt; Radio
+    &lt;select&gt;&lt;option&gt;Dropdown&lt;/option&gt;&lt;/select&gt;
+    &lt;textarea&gt;&lt;/textarea&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                </div>
+                <p>Each input type has specific use cases and validation rules. Choose the appropriate type for better user experience and data integrity.</p>
+            </div>
+
+            <!-- Semantics Section -->
+            <div id="semantics" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: var(--secondary-color); border-bottom: 2px solid var(--secondary-color); padding-bottom: 1rem;">Semantic HTML5</h2>
+                <p>Semantic HTML provides meaning to web content, improving SEO, accessibility, and code maintainability.</p>
+                
+                <h3>Key Semantic Elements</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;header&gt;    &lt;!-- Page or section header --&gt;
+&lt;nav&gt;       &lt;!-- Navigation links --&gt;
+&lt;main&gt;      &lt;!-- Main content --&gt;
+&lt;article&gt;   &lt;!-- Independent content --&gt;
+&lt;section&gt;   &lt;!-- Thematic grouping --&gt;
+&lt;aside&gt;     &lt;!-- Sidebar or related content --&gt;
+&lt;footer&gt;    &lt;!-- Page or section footer --&gt;
+&lt;figure&gt;    &lt;!-- Illustration or diagram --&gt;
+&lt;figcaption&gt; &lt;!-- Caption for figure --&gt;
+&lt;mark&gt;      &lt;!-- Highlighted text --&gt;
+&lt;time&gt;      &lt;!-- Date/time --&gt;
+&lt;progress&gt;  &lt;!-- Progress bar --&gt;</code></pre>
+                </div>
+
+                <h3>Semantic Layout Example</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Page&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Site Title&lt;/h1&gt;
+        &lt;nav&gt;&lt;!-- Navigation --&gt;&lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;article&gt;
+            &lt;h2&gt;Article Title&lt;/h2&gt;
+            &lt;p&gt;Content...&lt;/p&gt;
+        &lt;/article&gt;
+        &lt;aside&gt;&lt;!-- Sidebar --&gt;&lt;/aside&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;&lt;!-- Footer --&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- Media Section -->
+            <div id="media" style="background: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+                <h2 style="color: var(--success-color); border-bottom: 2px solid var(--success-color); padding-bottom: 1rem;">Media Elements</h2>
+                <p>HTML5 allows you to embed audio and video directly without third-party plugins.</p>
+                
+                <h3>Embedding Audio</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    Your browser doesn't support audio.
+&lt;/audio&gt;</code></pre>
+                </div>
+
+                <h3>Embedding Video</h3>
+                <div style="background: #f9fafb; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre><code>&lt;video width="320" height="240" controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    Your browser doesn't support video.
+&lt;/video&gt;</code></pre>
+                </div>
+
+                <h3>Additional Features</h3>
+                <ul>
+                    <li><code>controls</code> - Show play/pause controls</li>
+                    <li><code>autoplay</code> - Start playing automatically</li>
+                    <li><code>muted</code> - Mute audio by default</li>
+                    <li><code>loop</code> - Repeat when finished</li>
+                    <li><code>poster</code> - Show image before video starts (video only)</li>
+                </ul>
+            </div>
+
+            <!-- Navigation -->
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem; gap: 1rem; flex-wrap: wrap;">
+                <a href="basics.html" class="btn btn-outline">← Back to Basics</a>
+                <a href="advanced.html" class="btn btn-primary">Advanced Topics →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML Mastery</h4>
+                    <p>A comprehensive HTML tutorial platform designed to teach you professional web development skills.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="basics.html">Beginner Tutorials</a></li>
+                        <li><a href="intermediate.html">Intermediate</a></li>
+                        <li><a href="advanced.html">Advanced</a></li>
+                        <li><a href="editor.html">Code Editor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a href="labs.html">Labs</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML Mastery. All rights reserved. | Made with ❤️ for web developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
