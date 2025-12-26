@@ -3,13 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master HTML from basics to advanced with our comprehensive tutorial platform. Interactive code editor, hands-on exercises, and real-world projects.">
+    <meta name="keywords" content="HTML, HTML5, web development, tutorial, learning, code editor, exercises">
+    <meta name="author" content="HTML Mastery">
+    <meta name="theme-color" content="#2563eb">
+    <meta property="og:title" content="HTML Mastery - Complete Tutorial From Basics to Advanced">
+    <meta property="og:description" content="Learn HTML from basics to advanced with interactive tutorials and hands-on projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://htmlmastery.example/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HTML Mastery">
+    <meta name="twitter:description" content="Complete HTML tutorial platform with interactive editor and projects.">
     <title>HTML Mastery - Complete Tutorial From Basics to Advanced</title>
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/code-editor.css">
 </head>
 <body>
     <!-- Navigation Bar -->
-    <nav class="navbar">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="container">
             <div class="nav-brand">
                 <h1>🚀 HTML Mastery</h1>
@@ -18,11 +29,11 @@
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li class="dropdown">
-                    <a href="#" class="nav-link">Tutorials ▼</a>
-                    <div class="dropdown-menu">
-                        <a href="pages/basics.html">Beginners</a>
-                        <a href="pages/intermediate.html">Intermediate</a>
-                        <a href="pages/advanced.html">Advanced</a>
+                    <a href="#" class="nav-link" aria-haspopup="true" aria-expanded="false">Tutorials ▼</a>
+                    <div class="dropdown-menu" role="menu">
+                        <a href="pages/basics.html" role="menuitem">Beginners</a>
+                        <a href="pages/intermediate.html" role="menuitem">Intermediate</a>
+                        <a href="pages/advanced.html" role="menuitem">Advanced</a>
                     </div>
                 </li>
                 <li><a href="pages/exercises.html" class="nav-link">Exercises</a></li>
@@ -30,7 +41,7 @@
                 <li><a href="pages/editor.html" class="nav-link">Code Editor</a></li>
                 <li><a href="pages/about.html" class="nav-link">About</a></li>
             </ul>
-            <button class="menu-toggle" id="menuToggle">☰</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
         </div>
     </nav>
 
@@ -45,7 +56,7 @@
                     <a href="pages/editor.html" class="btn btn-secondary">Try Code Editor</a>
                 </div>
             </div>
-            <div class="hero-features">
+            <div class="hero-features" role="region" aria-label="Key features overview">
                 <div class="feature-card">
                     <h3>📚 Comprehensive Content</h3>
                     <p>Learn HTML from basics to advanced concepts with detailed explanations</p>
@@ -109,7 +120,7 @@
     </section>
 
     <!-- Statistics Section -->
-    <section class="stats">
+    <section class="stats" role="region" aria-label="Learning platform statistics">
         <div class="container">
             <div class="stat-item">
                 <h3>50+</h3>
@@ -169,7 +180,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer" role="contentinfo">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
