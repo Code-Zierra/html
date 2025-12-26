@@ -15,7 +15,7 @@ HTML Mastery is a fully-featured educational platform with:
 ## 📁 Project Structure
 
 ```
-nitro/
+html/
 ├── index.html                 # Home page with navigation and overview
 ├── pages/
 │   ├── basics.html           # Beginner level tutorials (10 lessons)
