@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive HTML code editor with live preview. Write, test, and download HTML code in real-time.">
+    <meta name="keywords" content="HTML editor, code editor, live preview, web development">
     <title>Interactive Code Editor - HTML Mastery</title>
     <link rel="stylesheet" href="../assets/css/styles.css">
     <link rel="stylesheet" href="../assets/css/code-editor.css">
@@ -53,18 +55,18 @@
             </div>
 
             <!-- Code Editor -->
-            <div class="code-editor-wrapper">
+            <div class="code-editor-wrapper" role="region" aria-label="Interactive HTML code editor">
                 <!-- Editor Panel -->
                 <div class="editor-panel">
                     <div class="editor-header">
-                        <span>HTML Code</span>
+                        <span id="editor-label">HTML Code</span>
                         <div class="editor-tools">
-                            <button id="formatBtn" title="Format Code">Format</button>
-                            <button id="clearBtn" title="Clear Code">Clear</button>
-                            <button id="downloadBtn" title="Download HTML">Download</button>
+                            <button id="formatBtn" title="Format Code" aria-label="Format and indent HTML code">Format</button>
+                            <button id="clearBtn" title="Clear Code" aria-label="Clear all code from editor">Clear</button>
+                            <button id="downloadBtn" title="Download HTML" aria-label="Download code as HTML file">Download</button>
                         </div>
                     </div>
-                    <textarea class="editor-textarea" placeholder="Write your HTML code here..."><!DOCTYPE html>
+                    <textarea class="editor-textarea" placeholder="Write your HTML code here..." aria-labelledby="editor-label"></textarea>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -113,9 +115,9 @@
                 <!-- Preview Panel -->
                 <div class="preview-panel">
                     <div class="preview-header">
-                        <span>Live Preview</span>
+                        <span id="preview-label">Live Preview</span>
                     </div>
-                    <div class="preview-content"></div>
+                    <div class="preview-content" aria-labelledby="preview-label"></div>
                 </div>
             </div>
 

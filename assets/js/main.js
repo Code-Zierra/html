@@ -47,6 +47,7 @@ class CodeEditor {
     constructor(editorSelector, previewSelector) {
         this.editor = document.querySelector(editorSelector);
         this.preview = document.querySelector(previewSelector);
+        this.iframe = null;
         this.iframeDocument = null;
         
         if (this.editor) {
@@ -55,13 +56,16 @@ class CodeEditor {
     }
 
     init() {
-        // Create iframe for preview
+        // Create iframe for preview with proper sandbox attributes
         if (this.preview && !this.preview.querySelector('iframe')) {
-            const iframe = document.createElement('iframe');
-            iframe.className = 'preview-frame';
-            iframe.sandbox.add('allow-scripts');
-            this.preview.appendChild(iframe);
-            this.iframeDocument = iframe.contentDocument;
+            this.iframe = document.createElement('iframe');
+            this.iframe.className = 'preview-frame';
+            // Add sandbox restrictions for security
+            this.iframe.setAttribute('sandbox', 'allow-scripts');
+            this.iframe.setAttribute('title', 'HTML Preview');
+            this.iframe.setAttribute('aria-label', 'Live preview of HTML code');
+            this.preview.appendChild(this.iframe);
+            this.iframeDocument = this.iframe.contentDocument || this.iframe.contentWindow.document;
         }
 
         // Event listeners
@@ -75,17 +79,32 @@ class CodeEditor {
     }
 
     updatePreview() {
-        if (!this.iframeDocument) return;
+        if (!this.iframeDocument || !this.iframe) return;
 
         const code = this.editor.value;
         
         try {
             this.iframeDocument.open();
+            // Write code safely
             this.iframeDocument.write(code);
             this.iframeDocument.close();
         } catch (error) {
             console.error('Preview error:', error);
+            // Show error in preview
+            try {
+                this.iframeDocument.open();
+                this.iframeDocument.write('<h2 style="color:red;">Preview Error</h2><p>' + this.escapeHtml(error.message) + '</p>');
+                this.iframeDocument.close();
+            } catch (e) {
+                console.error('Could not display error:', e);
+            }
         }
+    }
+
+    escapeHtml(text) {
+        const div = document.createElement('div');
+        div.textContent = text;
+        return div.innerHTML;
     }
 
     handleTab(e) {
